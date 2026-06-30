@@ -1,0 +1,62 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f1f5f9;
+    padding: 40px;
+}
+.contenedor-mercado{
+    max-width: 400px;
+    margin: 400px;
+}
+cabecera-mineral{
+    position: relative;
+    background-color: #1e3a8a;
+    color: #ffffff;
+    padding: 25px 20px;
+    border-radius: 6px 6px 0 0;
+}
+.cabecera-mineral h2{
+font-size: 1.3rem;
+padding-right: 100px;
+}
+.cabecera-mineral .subtitulo{
+    font-size: 0.85rem;
+    color: #93c5fd;
+    margin-top:4px ;
+}
+.insegnia-alerta{
+    position: absolute;
+    top: 12px; ;
+    right: 12px;
+    z-index: 20;
+    background-color: #ea580c;
+    color: #ffffff;
+    font-size: 0.75rem;
+    font-weight: bold;
+    padding: 4px 8px;
+    border-radius: 4px;
+    text-transform: uppercase;
+}
+.cuerpo-tarjeta{
+background-color: #ffffff;
+padding: 20px;
+border-left:1px solidcolor #cbd5eu;
+border-rigth:1px solidcolor  #cbd5eu;
+border-radius:0 0 6px 6px;
+}
+.cuerpo-tarjeta p{
+font-size: 0.9rem;
+color: #475569;
+line-height: 1.5;
+}
+.datos-tecnicos{
+    margin-top: 15px;
+    padding: 2px 4px;
+    font-size: 0.85rem;
+
+}
+
